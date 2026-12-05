@@ -61,3 +61,6 @@ npm-debug.log*
 # Temporary
 tmp/
 *.tmp
+
+# VisionCore local settings
+/visioncore/.env
