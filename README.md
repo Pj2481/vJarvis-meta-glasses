@@ -1,3 +1,16 @@
+# VisionCore
+
+VisionCore is a model-independent wearable assistant built on [VisionClaude by MR Dula Solutions](https://github.com/mrdulasolutions/visionclaude). Phase 2 runs on Node.js and provides a browser dashboard with text, optional browser speech and explicit camera frame attachment. The native iPhone client and its original Claude-based channel are preserved below.
+
+- [Windows, Ubuntu and browser installation](docs/installation.md)
+- [iPhone signing and cloud macOS builds](docs/ios-builds.md)
+- [Architecture and upstream audit](ARCHITECTURE.md)
+- [Roadmap](ROADMAP.md)
+- [Verification](docs/verification.md)
+- [Troubleshooting](docs/troubleshooting.md)
+
+---
+
 <h1 align="center">
 <pre>
 <span style="color:#FF9500">██╗   ██╗██╗███████╗██╗ ██████╗ ███╗   ██╗</span>

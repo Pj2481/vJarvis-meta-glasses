@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VisionCore</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><span aria-hidden="true">◉</span> VisionCore</div>
+    <span class="status" id="status" role="status">Connecting</span>
+  </header>
+  <main>
+    <aside>
+      <section aria-labelledby="camera-heading">
+        <h2 id="camera-heading">Camera</h2>
+        <div class="viewfinder">
+          <video id="video" playsinline muted hidden></video>
+          <div id="camera-placeholder">Camera off</div>
+          <span id="camera-live" class="live" hidden>● Live</span>
+        </div>
+        <div class="actions">
+          <button id="camera" type="button">Start camera</button>
+          <button id="capture" type="button" disabled>Attach frame</button>
+        </div>
+        <div id="attachment" class="attachment" hidden>
+          <img id="thumbnail" alt="Attached camera frame">
+          <button id="remove" type="button">Remove frame</button>
+        </div>
+      </section>
+      <section aria-labelledby="routing-heading">
+        <h2 id="routing-heading">Model routing</h2>
+        <label for="primary">Primary model</label>
+        <select id="primary" disabled></select>
+        <label for="fallback">Fallback model</label>
+        <select id="fallback" disabled></select>
+        <form id="unlock" hidden>
+          <label for="token">Access token</label>
+          <div class="actions">
+            <input id="token" type="password" required autocomplete="off">
+            <button>Connect</button>
+          </div>
+        </form>
+        <button id="retry" type="button" hidden>Retry connection</button>
+      </section>
+    </aside>
+    <section class="workspace" aria-labelledby="chat-heading">
+      <div class="chat-head">
+        <div>
+          <h1 id="chat-heading">Conversation</h1>
+          <p id="route-info">Messages stay in this tab until you send them to your selected model.</p>
+        </div>
+        <button id="clear" type="button">Clear</button>
+      </div>
+      <div id="transcript" role="log" aria-live="polite">
+        <p id="empty">Send a message, dictate a question, or attach a camera frame.</p>
+      </div>
+      <form id="chat">
+        <label for="message">Message</label>
+        <textarea id="message" rows="3" required maxlength="4000" placeholder="Ask VisionCore…"></textarea>
+        <div class="composer-actions">
+          <button id="mic" type="button">Dictate</button>
+          <label class="toggle"><input id="speak" type="checkbox"> Read replies aloud</label>
+          <button id="stop" type="button" disabled>Stop</button>
+          <button id="send" class="primary" disabled>Send</button>
+        </div>
+        <p id="feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
